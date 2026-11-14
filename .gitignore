@@ -1,0 +1,8 @@
+*.npy
+*.log
+*.mat
+__pycache__/
+.DS_Store
+data/
+derived/*
+!derived/human_eeg_category_matrix_20261029.npz
