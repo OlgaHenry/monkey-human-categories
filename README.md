@@ -82,11 +82,13 @@ channels over 0 to 633 ms, the monkey has 190 to 265 IT channels over 0 to 200 m
 
 ## Credits
 
-The idea of coarse, cross-person picture categories in EEG and the question about animals are mine. The
-suggestion to also cluster without labels, so that categories come from the brain rather than from our names,
-came from colleagues at the Institute for Advanced Consciousness Studies during the EEG Foundation Challenge
-2026 (Nicco Reggente, Cédric Cannard). Analysis code was written with an AI assistant; every hypothesis,
-threshold and interpretation was set by me before the numbers were computed.
+The idea of coarse, cross-person picture categories in EEG, the decision to let the categories come from the
+brain itself by clustering rather than from our labels, and the question about other species are mine. Cédric
+Cannard (IACS) suggested generalized eigendecomposition as a way to find response patterns shared across people
+without labels, and splitting animals into mammals, birds, insects and fish; both suggestions are used here.
+Nicco Reggente (IACS) independently raised the point that categories should come from the brain. The work grew
+out of a side analysis during the EEG Foundation Challenge 2026. Analysis code was written with an AI
+assistant; every hypothesis, threshold and interpretation was set by me before the numbers were computed.
 
 ## License
 
